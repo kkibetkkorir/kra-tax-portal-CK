@@ -115,7 +115,7 @@ const Services = () => {
                 <a href="#" className="btn btn-outline">
                   Learn More
                 </a>
-                <a href="#" className="btn btn-primary">
+                <a href="/guides/income-tax-return-form" className="btn btn-primary">
                   File Now
                 </a>
               </div>
@@ -147,7 +147,7 @@ const Services = () => {
                 <a href="#" className="btn btn-outline">
                   Learn More
                 </a>
-                <a href="#" className="btn btn-primary">
+                <a href="/dashboard" className="btn btn-primary">
                   Pay Now
                 </a>
               </div>
@@ -179,7 +179,7 @@ const Services = () => {
                 <a href="#" className="btn btn-outline">
                   Learn More
                 </a>
-                <a href="#" className="btn btn-primary">
+                <a href="/guides/tax-compliance-certificate-guide" className="btn btn-primary">
                   Apply Now
                 </a>
               </div>
@@ -221,7 +221,7 @@ const Services = () => {
                 <a href="#" className="btn btn-outline">
                   Learn More
                 </a>
-                <a href="#" className="btn btn-primary">
+                <a href="/register" className="btn btn-primary">
                   Register
                 </a>
               </div>
@@ -259,7 +259,7 @@ const Services = () => {
                 <a href="#" className="btn btn-outline">
                   Learn More
                 </a>
-                <a href="#" className="btn btn-primary">
+                <a href="/guides/value-added-tax-guide" className="btn btn-primary">
                   Register
                 </a>
               </div>
@@ -297,7 +297,7 @@ const Services = () => {
                 <a href="#" className="btn btn-outline">
                   Learn More
                 </a>
-                <a href="#" className="btn btn-primary">
+                <a href="/guides/exrcise-duty-guide" className="btn btn-primary">
                   Register
                 </a>
               </div>
@@ -669,13 +669,13 @@ const Services = () => {
             </div>
 
             <div className="action-buttons">
-              <a href="#" className="btn btn-primary">
+              <a href="/guides/income-tax-return-form" className="btn btn-primary">
                 <i className="fas fa-play"></i> Start Filing Now
               </a>
-              <a href="#" className="btn btn-outline">
+              <a href="/guides/personal-income-tax-guide" className="btn btn-outline">
                 <i className="fas fa-download"></i> Download Guide
               </a>
-              <a href="#" className="btn btn-outline">
+              <a href="/support-center" className="btn btn-outline">
                 <i className="fas fa-print"></i> Print This Guide
               </a>
             </div>
@@ -824,10 +824,10 @@ const Services = () => {
             </div>
 
             <div className="action-buttons">
-              <a href="#" className="btn btn-primary">
+              <a href="/guides/value-added-tax-guide" className="btn btn-primary">
                 <i className="fas fa-play"></i> File VAT Return
               </a>
-              <a href="#" className="btn btn-outline">
+              <a href="/guides/value-added-tax-guide" className="btn btn-outline">
                 <i className="fas fa-download"></i> Download VAT Guide
               </a>
             </div>
@@ -979,10 +979,10 @@ const Services = () => {
             </div>
 
             <div className="action-buttons">
-              <a href="#" className="btn btn-primary">
+              <a href="/guides/withholding-tax-guide" className="btn btn-primary">
                 <i className="fas fa-play"></i> File WHT Return
               </a>
-              <a href="#" className="btn btn-outline">
+              <a href="/guides/withholding-tax-guide" className="btn btn-outline">
                 <i className="fas fa-download"></i> Download WHT Guide
               </a>
             </div>

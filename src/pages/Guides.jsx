@@ -1,8 +1,10 @@
 import React, { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import './Guides.css';
 
 const Guides = () => {
   const [activeCategory, setActiveCategory] = useState('all');
+  const navigate = useNavigate();
 
   const guides = [
     {
@@ -14,6 +16,7 @@ const Guides = () => {
       icon: 'fas fa-file-invoice-dollar',
       readTime: '15 min read',
       level: 'Beginner',
+      route: '/guides/personal-income-tax-guide',
     },
     {
       id: 2,
@@ -24,6 +27,7 @@ const Guides = () => {
       icon: 'fas fa-receipt',
       readTime: '12 min read',
       level: 'Intermediate',
+      route: '/guides/value-added-tax-guide',
     },
     {
       id: 3,
@@ -34,6 +38,7 @@ const Guides = () => {
       icon: 'fas fa-hand-holding-usd',
       readTime: '14 min read',
       level: 'Intermediate',
+      route: '/guides/withholding-tax-guide',
     },
     {
       id: 4,
@@ -44,6 +49,7 @@ const Guides = () => {
       icon: 'fas fa-home',
       readTime: '10 min read',
       level: 'Beginner',
+      route: '/guides/rental-income-tax-guide',
     },
     {
       id: 5,
@@ -53,6 +59,7 @@ const Guides = () => {
       icon: 'fas fa-laptop-code',
       readTime: '8 min read',
       level: 'Beginner',
+      route: '/guides/new-digital-service-tax',
     },
     {
       id: 6,
@@ -62,6 +69,7 @@ const Guides = () => {
       icon: 'fas fa-wine-bottle',
       readTime: '15 min read',
       level: 'Advanced',
+      route: '/guides/exrcise-duty-guide',
     },
     {
       id: 7,
@@ -72,6 +80,7 @@ const Guides = () => {
       icon: 'fas fa-file-certificate',
       readTime: '12 min read',
       level: 'Intermediate',
+      route: '/guides/tax-compliance-certificate-guide',
     },
     {
       id: 8,
@@ -81,6 +90,7 @@ const Guides = () => {
       icon: 'fas fa-desktop',
       readTime: '20 min read',
       level: 'Beginner',
+      route: '/support-center',
     },
     {
       id: 9,
@@ -90,6 +100,7 @@ const Guides = () => {
       icon: 'fas fa-gavel',
       readTime: '18 min read',
       level: 'Advanced',
+      route: '/support-center',
     },
   ];
 
@@ -121,6 +132,12 @@ const Guides = () => {
 
     return matchesCategory && matchesLevel && matchesSearch;
   });
+
+  const handleGuideClick = (guide) => {
+    if (guide.route) {
+      navigate(guide.route);
+    }
+  };
 
   return (
     <div className="guides-container">
@@ -198,7 +215,10 @@ const Guides = () => {
                 </div>
               </div>
               <div className="guide-actions">
-                <button className="guide-btn primary">
+                <button 
+                  className="guide-btn primary"
+                  onClick={() => handleGuideClick(guide)}
+                >
                   <i className="fas fa-book-open"></i> Read Guide
                 </button>
                 <button className="guide-btn secondary">
@@ -224,7 +244,12 @@ const Guides = () => {
             <i className="fas fa-file-invoice-dollar"></i>
             <h3>Complete Tax Filing Guide 2023</h3>
             <p>Step-by-step instructions for filing your annual tax returns</p>
-            <button className="btn primary">Read Now</button>
+            <button 
+              className="btn primary"
+              onClick={() => navigate('/guides/income-tax-return-form')}
+            >
+              Read Now
+            </button>
           </div>
 
           <div className="featured-card">
@@ -232,7 +257,12 @@ const Guides = () => {
             <i className="fas fa-mobile-alt"></i>
             <h3>Mobile Tax Services Guide</h3>
             <p>How to use KRA mobile services for tax compliance</p>
-            <button className="btn primary">Read Now</button>
+            <button 
+              className="btn primary"
+              onClick={() => navigate('/support-center')}
+            >
+              Read Now
+            </button>
           </div>
         </div>
       </div>
